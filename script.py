@@ -33,4 +33,5 @@ debt_to_income = np.where(
 #ADD debt to income ratio column in dataset, STORE debt to income results in debt to  income ratio column in dataset
 df['Debt to Income'] = debt_to_income
 
+
 #END process
